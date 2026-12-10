@@ -1,4 +1,6 @@
 # Nova — Modern Workspace Landing Page
+## Live Demo
+[View the live site](https://rezamousavi0078.github.io/nova-landing-page/)
 
 Nova is a clean, responsive concept landing page designed for a modern productivity and project management tool.
 
